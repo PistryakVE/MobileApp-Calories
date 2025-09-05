@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Calories</string>
+    <string-array name="goal_names">
+        <item>снизить вес</item>
+        <item>поддержать вес</item>
+        <item>набрать массу</item>
+    </string-array>
+    <!-- Другие ресурсы -->
+    <string name="choose_goal">Выберите цель</string>
+
+    <string-array name="lifestyle_names">
+        <item>нагрузки 1-3 раза в неделю</item>
+        <item>нагрузки 3-5 раза в неделю</item>
+        <item>ежедневные нагрузки</item>
+    </string-array>
+    <!-- Другие ресурсы -->
+    <string name="choose_lifestyle">Выберите образ жизни</string>
+
+    <string-array name="sex_names">
+        <item>мужчина</item>
+        <item>женщина</item>
+    </string-array>
+    <!-- Другие ресурсы -->
+    <string name="choose_sex">Выберите пол</string>
+</resources>
